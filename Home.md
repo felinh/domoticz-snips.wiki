@@ -15,3 +15,4 @@ during assistant installation, you will be asked to fill 2 parameters: domoticz_
 `[secret]`
 `domoticz_ip=xx.xx.xx.xx`
 `domoticz_port=8080`
+in /var/lib/snips/skills/domoticz-snips
