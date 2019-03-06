@@ -10,10 +10,10 @@ steps of the code:
 * match object of the action with the list of switches/scenes retreived (jellyfish  lib)
 * apply the related command  with [Domoticz_API/JSON_URL](https://www.domoticz.com/wiki/Domoticz_API/JSON_URL%27s)
 
-during assistant installation, you should be asked to fill 2 parameters: domoticz_ip, domoticz_port.
+during assistant installation, you should be asked to fill 2 parameters: domoticz_IP, domoticz_Port.
 If not (due to a plateform bug) create manually your config.ini:
 `[global]`
 `[secret]`
-`domoticz_ip=xx.xx.xx.xx`
-`domoticz_port=yyyy`
+`domoticz_IP=xx.xx.xx.xx`
+`domoticz_Port=yyyy`
 in /var/lib/snips/skills/domoticz-snips
