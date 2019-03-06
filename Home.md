@@ -11,9 +11,5 @@ steps of the code:
 * apply the related command  with [Domoticz_API/JSON_URL](https://www.domoticz.com/wiki/Domoticz_API/JSON_URL%27s)
 
 during assistant installation, you should be asked to fill 2 parameters: domoticz_IP, domoticz_Port.
-If not (due to a plateform bug) create manually your config.ini:
-`[global]`
-`[secret]`
-`domoticz_IP=xx.xx.xx.xx`
-`domoticz_Port=yyyy`
+If not (due to a plateform bug) create manually your config.ini (attached exemple)
 in /var/lib/snips/skills/domoticz-snips
